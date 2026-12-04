@@ -16,8 +16,6 @@ A minimal blockchain and cryptocurrency in Go, built step by step to learn how b
 - P2P nodes, longest-chain consensus and a 51% attack simulation
 - HD wallets: BIP39 mnemonics and BIP32/BIP44 derivation
 
-It follows the course "Bootcamp de Blockchain y Web3" (Joan Amengual), which builds this in Python. The Go implementation here is my own.
-
 ## Architecture
 
 Planned layout (packages appear as milestones land):
