@@ -12,6 +12,8 @@ Status: ⬜ not started · 🟡 in progress · ✅ done
 
 **Goal:** a `Block` type (index, timestamp, data, previous hash, nonce, hash), deterministic serialization, SHA-256 hashing, a genesis block and a chain of linked blocks. Changing any past block breaks every hash after it.
 
+**Guide (Spanish):** [Bloques y hashing](https://claude.ai/artifact/SawLcWU55uP7Vo17EkrC4D). Read; build steps not started yet.
+
 ## 2. Proof of Work and difficulty adjustment ⬜
 
 **Goal:** mine blocks by searching for a nonce whose hash meets a target, and adjust the difficulty from the observed block time.
